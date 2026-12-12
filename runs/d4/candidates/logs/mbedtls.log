@@ -1,0 +1,375 @@
+-- The C compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Found Python3: /opt/venv/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS - Success
+-- Found Perl: /usr/bin/perl (found version "5.38.2") 
+-- Found Threads: TRUE  
+-- Configuring done (0.8s)
+-- Generating done (0.1s)
+-- Build files have been written to: /work/mbedtls/b
+[  2%] Building C object tf-psa-crypto/utilities/CMakeFiles/utilities.dir/asn1parse.c.o
+[  2%] Generating version_features.c
+[  2%] Generating ssl_debug_helpers_generated.c
+[  2%] Generating error.c
+[  2%] Generating query_config.c
+[  3%] Building C object tf-psa-crypto/extras/CMakeFiles/extras.dir/lms.c.o
+[  2%] Generating psa_crypto_driver_wrappers.h, psa_crypto_driver_wrappers_no_static.c
+[  4%] Generating tf_psa_crypto_config_check_before.h, tf_psa_crypto_config_check_user.h, tf_psa_crypto_config_check_final.h
+[  4%] Generating psa_constant_names_generated.c
+[  5%] Building C object tf-psa-crypto/utilities/CMakeFiles/utilities.dir/asn1write.c.o
+[  5%] Generating tests/include/test/test_keys.h
+[  5%] Building C object tf-psa-crypto/platform/CMakeFiles/platform.dir/memory_buffer_alloc.c.o
+[  5%] Generating mbedtls_config_check_before.h, mbedtls_config_check_user.h, mbedtls_config_check_final.h
+[  5%] Generating tests/include/test/test_keys.h
+[  6%] Generating tests/include/test/test_certs.h
+[  6%] Building C object tf-psa-crypto/extras/CMakeFiles/extras.dir/lmots.c.o
+[  6%] Built target generate_query_config_c
+[  7%] Building C object tf-psa-crypto/platform/CMakeFiles/platform.dir/platform.c.o
+[  7%] Building C object tf-psa-crypto/utilities/CMakeFiles/utilities.dir/base64.c.o
+[  7%] Building C object tf-psa-crypto/platform/CMakeFiles/platform.dir/platform_util.c.o
+[  7%] Building C object tf-psa-crypto/extras/CMakeFiles/extras.dir/md.c.o
+[  7%] Built target mbedtls_test_keys_header
+[  7%] Built target tf_psa_crypto_test_keys_header
+[  7%] Building C object tf-psa-crypto/utilities/CMakeFiles/utilities.dir/constant_time.c.o
+[  7%] Built target generate_psa_constant_names_generated_c
+[  8%] Building C object tf-psa-crypto/platform/CMakeFiles/platform.dir/threading.c.o
+[  8%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/asn1_helpers.c.o
+[  9%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/asn1_helpers.c.o
+[ 10%] Building C object tf-psa-crypto/utilities/CMakeFiles/utilities.dir/oid.c.o
+[ 10%] Building C object tf-psa-crypto/utilities/CMakeFiles/utilities.dir/pem.c.o
+[ 10%] Built target libmbedtls_generated_files_target
+[ 10%] Building C object tf-psa-crypto/utilities/CMakeFiles/utilities.dir/pkcs5.c.o
+[ 10%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/bignum_codepath_check.c.o
+[ 10%] Building C object tf-psa-crypto/extras/CMakeFiles/extras.dir/nist_kw.c.o
+[ 10%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/bignum_helpers.c.o
+[ 10%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/bignum_codepath_check.c.o
+[ 10%] Built target mbedtls_test_certs_header
+[ 11%] Building C object tf-psa-crypto/extras/CMakeFiles/extras.dir/pk.c.o
+[ 11%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/drivers/hash.c.o
+[ 11%] Built target libmbedx509_generated_files_target
+[ 11%] Built target platform
+[ 11%] Building C object tf-psa-crypto/extras/CMakeFiles/extras.dir/pk_ecc.c.o
+[ 11%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/drivers/platform_builtin_keys.c.o
+[ 11%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/bignum_helpers.c.o
+[ 11%] Building C object tf-psa-crypto/extras/CMakeFiles/extras.dir/pk_rsa.c.o
+[ 12%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/drivers/hash.c.o
+[ 13%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/drivers/platform_builtin_keys.c.o
+[ 14%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/drivers/test_driver_asymmetric_encryption.c.o
+[ 14%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/drivers/test_driver_aead.c.o
+[ 15%] Building C object tf-psa-crypto/extras/CMakeFiles/extras.dir/pk_wrap.c.o
+[ 15%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/drivers/test_driver_cipher.c.o
+[ 15%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/drivers/test_driver_aead.c.o
+[ 15%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/drivers/test_driver_asymmetric_encryption.c.o
+[ 15%] Building C object CMakeFiles/mbedtls_test_helpers.dir/tests/src/certs.c.o
+[ 16%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/drivers/test_driver_cipher.c.o
+[ 16%] Building C object CMakeFiles/mbedtls_test_helpers.dir/tests/src/ssl_context_reset_verifier.c.o
+[ 16%] Building C object tf-psa-crypto/extras/CMakeFiles/extras.dir/pkparse.c.o
+[ 16%] Building C object tf-psa-crypto/extras/CMakeFiles/extras.dir/pkwrite.c.o
+[ 17%] Building C object CMakeFiles/mbedtls_test_helpers.dir/tests/src/ssl_hrr_reset_verifier.c.o
+[ 17%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/drivers/test_driver_key_agreement.c.o
+[ 17%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/drivers/test_driver_key_agreement.c.o
+[ 17%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/drivers/test_driver_key_management.c.o
+[ 18%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/drivers/test_driver_key_management.c.o
+[ 18%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/drivers/test_driver_mac.c.o
+[ 19%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/drivers/test_driver_mac.c.o
+[ 19%] Building C object CMakeFiles/mbedtls_test_helpers.dir/tests/src/test_helpers/ssl_helpers.c.o
+[ 19%] Built target utilities
+[ 19%] Built target libtfpsacrypto_generated_files_target
+[ 19%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/drivers/test_driver_pake.c.o
+[ 19%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/drivers/test_driver_pake.c.o
+[ 19%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/drivers/test_driver_signature.c.o
+[ 20%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/drivers/test_driver_signature.c.o
+[ 20%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/drivers/xof.c.o
+[ 21%] Building C object tf-psa-crypto/drivers/everest/CMakeFiles/everest.dir/library/x25519.c.o
+[ 21%] Building C object tf-psa-crypto/drivers/everest/CMakeFiles/everest.dir/library/Hacl_Curve25519_joined.c.o
+[ 22%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/drivers/xof.c.o
+[ 22%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/fake_external_rng_for_test.c.o
+[ 22%] Building C object tf-psa-crypto/drivers/p256-m/CMakeFiles/p256-m.dir/p256-m_driver_entrypoints.c.o
+[ 22%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/fake_external_rng_for_test.c.o
+[ 22%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/fork_helpers.c.o
+[ 23%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/fork_helpers.c.o
+[ 23%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/aes.c.o
+[ 24%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/helpers.c.o
+[ 25%] Building C object tf-psa-crypto/drivers/pqcp/CMakeFiles/pqcp.dir/src/pqcp_buffer_alloc.c.o
+[ 25%] Building C object tf-psa-crypto/drivers/p256-m/CMakeFiles/p256-m.dir/p256-m/p256-m.c.o
+[ 25%] Building C object tf-psa-crypto/drivers/pqcp/CMakeFiles/pqcp.dir/src/psa_crypto_mldsa.c.o
+[ 25%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/helpers.c.o
+[ 26%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/psa_crypto_helpers.c.o
+[ 26%] Built target everest
+[ 26%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/pk_helpers.c.o
+[ 26%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/aesce.c.o
+[ 26%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/psa_crypto_stubs.c.o
+[ 26%] Building C object tf-psa-crypto/drivers/pqcp/CMakeFiles/pqcp.dir/src/wrap_mldsa_native.c.o
+[ 26%] Built target p256-m
+[ 26%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/psa_exercise_key.c.o
+[ 26%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/pk_helpers.c.o
+[ 27%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/aesni.c.o
+[ 27%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/aria.c.o
+[ 27%] Built target pqcp
+[ 27%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/bignum.c.o
+[ 28%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/psa_memory_poisoning_wrappers.c.o
+[ 28%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/psa_crypto_helpers.c.o
+[ 29%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/psa_crypto_stubs.c.o
+[ 29%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/random.c.o
+[ 29%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/test_memory.c.o
+[ 29%] Built target extras
+[ 30%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/bignum_core.c.o
+[ 30%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/psa_exercise_key.c.o
+[ 30%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/bignum_mod.c.o
+[ 30%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/camellia.c.o
+[ 30%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/bignum_mod_raw.c.o
+[ 31%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/block_cipher.c.o
+[ 31%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/psa_memory_poisoning_wrappers.c.o
+[ 32%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/framework/tests/src/threading_helpers.c.o
+[ 33%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/random.c.o
+[ 33%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/ccm.c.o
+[ 33%] Building C object tf-psa-crypto/CMakeFiles/tf_psa_crypto_test.dir/tests/src/psa_test_wrappers.c.o
+[ 34%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/chacha20.c.o
+[ 34%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/test_memory.c.o
+[ 34%] Building C object CMakeFiles/mbedtls_test.dir/framework/tests/src/threading_helpers.c.o
+[ 34%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/chacha20_neon.c.o
+[ 35%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/cipher.c.o
+[ 34%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/chachapoly.c.o
+[ 35%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/cipher_wrap.c.o
+[ 35%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/cmac.c.o
+[ 36%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/ctr_drbg.c.o
+[ 36%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/ecdsa.c.o
+[ 36%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/ecjpake.c.o
+[ 37%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/ecp.c.o
+[ 37%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/ecp_curves.c.o
+[ 37%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/entropy.c.o
+[ 38%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/entropy_poll.c.o
+[ 38%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/gcm.c.o
+[ 38%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/hmac_drbg.c.o
+[ 38%] Built target mbedtls_test_helpers
+[ 39%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/poly1305.c.o
+[ 39%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/md5.c.o
+[ 39%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_aead.c.o
+[ 39%] Built target tf_psa_crypto_test
+[ 40%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_cipher.c.o
+[ 40%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_ecp.c.o
+[ 40%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_ffdh.c.o
+[ 41%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_hash.c.o
+[ 41%] Built target mbedtls_test
+[ 41%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_mac.c.o
+[ 41%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_pake.c.o
+[ 42%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_rsa.c.o
+[ 42%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_xof.c.o
+[ 42%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_util_internal.c.o
+[ 42%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/rsa.c.o
+[ 43%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/ripemd160.c.o
+[ 43%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/rsa_alt_helpers.c.o
+[ 44%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/sha1.c.o
+[ 44%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/sha256.c.o
+[ 44%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/sha3.c.o
+[ 45%] Building C object tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/sha512.c.o
+[ 45%] Built target builtin
+[ 47%] Building C object tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/psa_its_file.c.o
+[ 47%] Building C object tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/psa_crypto_slot_management.c.o
+[ 47%] Building C object tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/psa_crypto_storage.c.o
+[ 47%] Building C object tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/psa_crypto_random.c.o
+[ 47%] Building C object tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/psa_crypto_client.c.o
+[ 47%] Building C object tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/psa_util.c.o
+[ 47%] Building C object tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/psa_crypto.c.o
+[ 48%] Building C object tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/tf_psa_crypto_config.c.o
+[ 48%] Building C object tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/tf_psa_crypto_version.c.o
+[ 48%] Building C object tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/psa_crypto_driver_wrappers_no_static.c.o
+[ 48%] Linking C static library libtfpsacrypto.a
+[ 49%] Built target tfpsacrypto
+[ 51%] Building C object tf-psa-crypto/programs/psa/CMakeFiles/psa_constant_names.dir/psa_constant_names.c.o
+[ 51%] Building C object tf-psa-crypto/programs/psa/CMakeFiles/aead_demo.dir/aead_demo.c.o
+[ 51%] Building C object tf-psa-crypto/programs/psa/CMakeFiles/crypto_examples.dir/crypto_examples.c.o
+[ 53%] Building C object tf-psa-crypto/programs/psa/CMakeFiles/key_ladder_demo.dir/key_ladder_demo.c.o
+[ 54%] Building C object tf-psa-crypto/programs/psa/CMakeFiles/hmac_demo.dir/hmac_demo.c.o
+[ 54%] Building C object tf-psa-crypto/programs/test/CMakeFiles/which_aes.dir/which_aes.c.o
+[ 53%] Building C object tf-psa-crypto/programs/test/CMakeFiles/benchmark.dir/benchmark.c.o
+[ 54%] Building C object tf-psa-crypto/programs/test/CMakeFiles/tf_psa_crypto_zeroize.dir/__/__/framework/tests/programs/zeroize.c.o
+[ 54%] Building C object library/CMakeFiles/mbedx509.dir/error.c.o
+[ 54%] Building C object library/CMakeFiles/mbedx509.dir/pkcs7.c.o
+[ 54%] Building C object library/CMakeFiles/mbedx509.dir/x509.c.o
+[ 54%] Building C object tf-psa-crypto/programs/psa/CMakeFiles/generate_random_uuid.dir/generate_random_uuid.c.o
+[ 55%] Building C object tf-psa-crypto/programs/fuzz/CMakeFiles/fuzz_privkey.dir/fuzz_privkey.c.o
+[ 56%] Building C object library/CMakeFiles/mbedx509.dir/mbedtls_config.c.o
+[ 56%] Building C object tf-psa-crypto/programs/fuzz/CMakeFiles/fuzz_pubkey.dir/fuzz_pubkey.c.o
+[ 56%] Building C object tf-psa-crypto/programs/psa/CMakeFiles/psa_hash.dir/psa_hash.c.o
+[ 57%] Building C object library/CMakeFiles/mbedx509.dir/x509_create.c.o
+[ 57%] Linking C executable which_aes
+[ 57%] Linking C executable tf_psa_crypto_zeroize
+[ 57%] Building C object tf-psa-crypto/programs/fuzz/CMakeFiles/fuzz_privkey.dir/fuzz_onefile.c.o
+[ 57%] Linking C executable hmac_demo
+[ 57%] Building C object tf-psa-crypto/programs/fuzz/CMakeFiles/fuzz_pubkey.dir/fuzz_onefile.c.o
+[ 57%] Linking C executable aead_demo
+[ 57%] Built target tf_psa_crypto_zeroize
+[ 57%] Linking C executable generate_random_uuid
+[ 57%] Built target which_aes
+[ 57%] Building C object library/CMakeFiles/mbedx509.dir/x509_crt.c.o
+[ 57%] Building C object tf-psa-crypto/programs/fuzz/CMakeFiles/fuzz_privkey.dir/fuzz_common.c.o
+[ 57%] Linking C executable crypto_examples
+[ 58%] Linking C executable psa_hash
+[ 58%] Building C object library/CMakeFiles/mbedx509.dir/x509_crl.c.o
+[ 59%] Linking C executable fuzz_pubkey
+[ 60%] Building C object library/CMakeFiles/mbedx509.dir/x509_csr.c.o
+[ 60%] Built target hmac_demo
+[ 60%] Building C object library/CMakeFiles/mbedx509.dir/x509_oid.c.o
+[ 60%] Building C object library/CMakeFiles/mbedx509.dir/x509write.c.o
+[ 61%] Linking C executable fuzz_privkey
+[ 61%] Built target generate_random_uuid
+[ 61%] Built target psa_hash
+[ 61%] Built target crypto_examples
+[ 62%] Building C object library/CMakeFiles/mbedx509.dir/x509write_crt.c.o
+[ 62%] Building C object library/CMakeFiles/mbedx509.dir/x509write_csr.c.o
+[ 62%] Built target fuzz_pubkey
+[ 62%] Built target aead_demo
+[ 63%] Linking C executable key_ladder_demo
+[ 63%] Built target fuzz_privkey
+[ 63%] Built target key_ladder_demo
+[ 64%] Linking C executable benchmark
+[ 64%] Linking C static library libmbedx509.a
+[ 64%] Linking C executable psa_constant_names
+[ 65%] Built target mbedx509
+[ 65%] Built target benchmark
+[ 65%] Building C object programs/x509/CMakeFiles/cert_write.dir/cert_write.c.o
+[ 65%] Building C object programs/util/CMakeFiles/strerror.dir/strerror.c.o
+[ 65%] Building C object programs/x509/CMakeFiles/crl_app.dir/crl_app.c.o
+[ 65%] Building C object library/CMakeFiles/mbedtls.dir/debug.c.o
+[ 66%] Building C object programs/x509/CMakeFiles/cert_req.dir/cert_req.c.o
+[ 66%] Building C object library/CMakeFiles/mbedtls.dir/mps_trace.c.o
+[ 66%] Building C object library/CMakeFiles/mbedtls.dir/net_sockets.c.o
+[ 67%] Building C object library/CMakeFiles/mbedtls.dir/mps_reader.c.o
+[ 67%] Building C object library/CMakeFiles/mbedtls.dir/ssl_client.c.o
+[ 67%] Building C object library/CMakeFiles/mbedtls.dir/ssl_ciphersuites.c.o
+[ 68%] Building C object programs/util/CMakeFiles/pem2der.dir/pem2der.c.o
+[ 70%] Building C object library/CMakeFiles/mbedtls.dir/ssl_cache.c.o
+[ 70%] Building C object library/CMakeFiles/mbedtls.dir/ssl_cookie.c.o
+[ 70%] Building C object library/CMakeFiles/mbedtls.dir/ssl_debug_helpers_generated.c.o
+[ 70%] Building C object programs/x509/CMakeFiles/req_app.dir/req_app.c.o
+[ 70%] Linking C executable strerror
+[ 70%] Built target psa_constant_names
+[ 70%] Linking C executable crl_app
+[ 70%] Building C object library/CMakeFiles/mbedtls.dir/ssl_msg.c.o
+[ 70%] Linking C executable req_app
+[ 71%] Building C object library/CMakeFiles/mbedtls.dir/ssl_ticket.c.o
+[ 71%] Building C object library/CMakeFiles/mbedtls.dir/ssl_tls.c.o
+[ 71%] Linking C executable pem2der
+[ 71%] Building C object library/CMakeFiles/mbedtls.dir/ssl_tls12_client.c.o
+[ 72%] Building C object library/CMakeFiles/mbedtls.dir/ssl_tls12_server.c.o
+[ 72%] Building C object library/CMakeFiles/mbedtls.dir/ssl_tls13_keys.c.o
+[ 72%] Building C object library/CMakeFiles/mbedtls.dir/ssl_tls13_server.c.o
+[ 72%] Linking C executable cert_req
+[ 72%] Built target crl_app
+[ 72%] Built target strerror
+[ 73%] Building C object library/CMakeFiles/mbedtls.dir/ssl_tls13_client.c.o
+[ 73%] Building C object library/CMakeFiles/mbedtls.dir/timing.c.o
+[ 73%] Built target req_app
+[ 73%] Building C object library/CMakeFiles/mbedtls.dir/ssl_tls13_generic.c.o
+[ 74%] Building C object library/CMakeFiles/mbedtls.dir/version.c.o
+[ 74%] Building C object library/CMakeFiles/mbedtls.dir/version_features.c.o
+[ 74%] Built target pem2der
+[ 74%] Built target cert_req
+[ 75%] Linking C executable cert_write
+[ 75%] Built target cert_write
+[ 75%] Linking C static library libmbedtls.a
+[ 76%] Built target mbedtls
+[ 77%] Building C object programs/fuzz/CMakeFiles/fuzz_x509crt.dir/fuzz_x509crt.c.o
+[ 77%] Building C object programs/fuzz/CMakeFiles/fuzz_dtlsclient.dir/fuzz_dtlsclient.c.o
+[ 77%] Building C object programs/fuzz/CMakeFiles/fuzz_dtlsserver.dir/fuzz_dtlsserver.c.o
+[ 77%] Building C object programs/fuzz/CMakeFiles/fuzz_x509crl.dir/fuzz_x509crl.c.o
+[ 77%] Building C object programs/fuzz/CMakeFiles/fuzz_pkcs7.dir/fuzz_pkcs7.c.o
+[ 77%] Building C object programs/ssl/CMakeFiles/mini_client.dir/mini_client.c.o
+[ 77%] Building C object programs/ssl/CMakeFiles/dtls_server.dir/dtls_server.c.o
+[ 77%] Building C object programs/fuzz/CMakeFiles/fuzz_server.dir/fuzz_server.c.o
+[ 77%] Building C object programs/fuzz/CMakeFiles/fuzz_x509csr.dir/fuzz_x509csr.c.o
+[ 77%] Building C object programs/ssl/CMakeFiles/ssl_context_info.dir/ssl_context_info.c.o
+[ 77%] Building C object programs/ssl/CMakeFiles/ssl_client1.dir/ssl_client1.c.o
+[ 77%] Building C object programs/ssl/CMakeFiles/ssl_fork_server.dir/ssl_fork_server.c.o
+[ 78%] Building C object programs/fuzz/CMakeFiles/fuzz_client.dir/fuzz_client.c.o
+[ 78%] Building C object programs/ssl/CMakeFiles/dtls_client.dir/dtls_client.c.o
+[ 79%] Building C object programs/ssl/CMakeFiles/ssl_mail_client.dir/ssl_mail_client.c.o
+[ 79%] Building C object programs/ssl/CMakeFiles/ssl_client2.dir/ssl_client2.c.o
+[ 81%] Building C object programs/fuzz/CMakeFiles/fuzz_x509csr.dir/__/__/tf-psa-crypto/programs/fuzz/fuzz_onefile.c.o
+[ 81%] Building C object programs/fuzz/CMakeFiles/fuzz_x509crl.dir/__/__/tf-psa-crypto/programs/fuzz/fuzz_onefile.c.o
+[ 82%] Building C object programs/fuzz/CMakeFiles/fuzz_x509crt.dir/__/__/tf-psa-crypto/programs/fuzz/fuzz_onefile.c.o
+[ 82%] Building C object programs/fuzz/CMakeFiles/fuzz_pkcs7.dir/__/__/tf-psa-crypto/programs/fuzz/fuzz_onefile.c.o
+[ 82%] Building C object programs/fuzz/CMakeFiles/fuzz_dtlsclient.dir/__/__/tf-psa-crypto/programs/fuzz/fuzz_onefile.c.o
+[ 83%] Linking C executable mini_client
+[ 84%] Building C object programs/fuzz/CMakeFiles/fuzz_server.dir/__/__/tf-psa-crypto/programs/fuzz/fuzz_onefile.c.o
+[ 84%] Building C object programs/fuzz/CMakeFiles/fuzz_dtlsserver.dir/__/__/tf-psa-crypto/programs/fuzz/fuzz_onefile.c.o
+[ 84%] Building C object programs/fuzz/CMakeFiles/fuzz_client.dir/__/__/tf-psa-crypto/programs/fuzz/fuzz_onefile.c.o
+[ 85%] Linking C executable ssl_client1
+[ 85%] Linking C executable fuzz_x509csr
+[ 85%] Linking C executable fuzz_x509crl
+[ 85%] Linking C executable fuzz_x509crt
+[ 85%] Linking C executable fuzz_pkcs7
+[ 85%] Linking C executable ssl_fork_server
+[ 86%] Linking C executable dtls_client
+[ 86%] Linking C executable dtls_server
+[ 87%] Building C object programs/fuzz/CMakeFiles/fuzz_dtlsclient.dir/__/__/tf-psa-crypto/programs/fuzz/fuzz_common.c.o
+[ 88%] Building C object programs/fuzz/CMakeFiles/fuzz_dtlsserver.dir/__/__/tf-psa-crypto/programs/fuzz/fuzz_common.c.o
+[ 88%] Building C object programs/fuzz/CMakeFiles/fuzz_server.dir/__/__/tf-psa-crypto/programs/fuzz/fuzz_common.c.o
+[ 88%] Building C object programs/fuzz/CMakeFiles/fuzz_client.dir/__/__/tf-psa-crypto/programs/fuzz/fuzz_common.c.o
+[ 88%] Linking C executable fuzz_dtlsclient
+[ 88%] Linking C executable fuzz_dtlsserver
+[ 88%] Built target fuzz_x509crl
+[ 88%] Built target ssl_fork_server
+[ 88%] Linking C executable fuzz_server
+[ 88%] Building C object programs/ssl/CMakeFiles/ssl_client2.dir/ssl_test_lib.c.o
+[ 88%] Built target fuzz_pkcs7
+[ 89%] Building C object programs/ssl/CMakeFiles/ssl_client2.dir/__/test/query_config.c.o
+[ 89%] Built target mini_client
+[ 89%] Built target ssl_client1
+[ 89%] Built target fuzz_x509csr
+[ 89%] Built target fuzz_x509crt
+[ 89%] Built target dtls_server
+[ 89%] Building C object programs/ssl/CMakeFiles/ssl_server.dir/ssl_server.c.o
+[ 90%] Building C object programs/ssl/CMakeFiles/ssl_server2.dir/ssl_server2.c.o
+[ 90%] Built target dtls_client
+[ 90%] Building C object programs/ssl/CMakeFiles/ssl_pthread_server.dir/ssl_pthread_server.c.o
+[ 90%] Building C object programs/test/CMakeFiles/query_compile_time_config.dir/__/__/framework/tests/programs/query_compile_time_config.c.o
+[ 91%] Building C object programs/test/CMakeFiles/metatest.dir/__/__/framework/tests/programs/metatest.c.o
+[ 92%] Linking C executable ssl_mail_client
+[ 92%] Linking C executable fuzz_client
+[ 93%] Building C object programs/test/CMakeFiles/query_compile_time_config.dir/query_config.c.o
+[ 93%] Building C object programs/test/CMakeFiles/query_included_headers.dir/__/__/framework/tests/programs/query_included_headers.c.o
+[ 94%] Linking C executable ssl_pthread_server
+[ 95%] Linking C executable query_included_headers
+[ 96%] Linking C executable ssl_context_info
+[ 96%] Building C object programs/ssl/CMakeFiles/ssl_server2.dir/ssl_test_lib.c.o
+[ 96%] Built target fuzz_dtlsclient
+[ 96%] Built target fuzz_server
+[ 96%] Building C object programs/ssl/CMakeFiles/ssl_server2.dir/__/test/query_config.c.o
+[ 96%] Built target fuzz_dtlsserver
+[ 97%] Building C object programs/test/CMakeFiles/selftest.dir/selftest.c.o
+[ 97%] Built target ssl_mail_client
+[ 98%] Building C object programs/test/CMakeFiles/udp_proxy.dir/udp_proxy.c.o
+[ 98%] Linking C executable ssl_server
+[ 98%] Building C object programs/test/CMakeFiles/zeroize.dir/__/__/framework/tests/programs/zeroize.c.o
+[ 98%] Built target fuzz_client
+[ 98%] Linking C executable metatest
+[ 98%] Building C object programs/x509/CMakeFiles/cert_app.dir/cert_app.c.o
+[ 98%] Built target ssl_pthread_server
+[ 98%] Building C object programs/x509/CMakeFiles/load_roots.dir/load_roots.c.o
+[ 98%] Built target query_included_headers
+[ 98%] Built target ssl_context_info
+[ 99%] Linking C executable zeroize
+[ 99%] Built target ssl_server
+[ 99%] Built target metatest
+[ 99%] Linking C executable selftest
+[ 99%] Linking C executable load_roots
+[ 99%] Linking C executable cert_app
+[ 99%] Linking C executable query_compile_time_config
+[ 99%] Built target zeroize
+[ 99%] Built target selftest
+[ 99%] Built target load_roots
+[ 99%] Built target query_compile_time_config
+[ 99%] Built target cert_app
+[ 99%] Linking C executable udp_proxy
+[ 99%] Built target udp_proxy
+[ 99%] Linking C executable ssl_client2
+[ 99%] Built target ssl_client2
+[100%] Linking C executable ssl_server2
+[100%] Built target ssl_server2

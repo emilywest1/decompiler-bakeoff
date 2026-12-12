@@ -1,0 +1,8 @@
+mongoose/tutorials/rp/pico-rm2//main.c:4:10: fatal error: pico/stdlib.h: No such file or directory
+    4 | #include "pico/stdlib.h"
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+mongoose/tutorials/rp/pico-rm2//wifi.c:4:10: fatal error: hardware/pio.h: No such file or directory
+    4 | #include "hardware/pio.h"
+      |          ^~~~~~~~~~~~~~~~
+compilation terminated.

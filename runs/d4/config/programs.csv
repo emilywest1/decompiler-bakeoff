@@ -1,0 +1,4 @@
+name,repo,commit,ref,binary
+mbedtls,https://github.com/Mbed-TLS/mbedtls,ae4c2b2532fee699f4b2d24011b87fc275e5f2de,development (tip 2026-12-09),programs/test/selftest
+sqlite,https://github.com/sqlite/sqlite,01d2ef3cb63efd8212382f23b810bee0e80eab7c,master (tip 2026-12-09),sqlite3
+mongoose,https://github.com/cesanta/mongoose,3afc9c91be21329d7a230c83477a0fade7556284,master (tip 2026-12-09),tutorials/mdns-server

@@ -1,0 +1,8 @@
+mongoose/tutorials/rp/pico-rndis-device//main.c:5:10: fatal error: net.h: No such file or directory
+    5 | #include "net.h"
+      |          ^~~~~~~
+compilation terminated.
+mongoose/tutorials/rp/pico-rndis-device//usb_descriptors.c:26:10: fatal error: tusb.h: No such file or directory
+   26 | #include "tusb.h"
+      |          ^~~~~~~~
+compilation terminated.

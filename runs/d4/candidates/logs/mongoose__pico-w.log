@@ -1,0 +1,58 @@
+mongoose/tutorials/rp/pico-w//main.c: In function ‘blink_task’:
+mongoose/tutorials/rp/pico-w//main.c:9:5: warning: implicit declaration of function ‘cyw43_arch_gpio_put’ [-Wimplicit-function-declaration]
+    9 |     cyw43_arch_gpio_put(CYW43_WL_GPIO_LED_PIN,
+      |     ^~~~~~~~~~~~~~~~~~~
+mongoose/tutorials/rp/pico-w//main.c:9:25: error: ‘CYW43_WL_GPIO_LED_PIN’ undeclared (first use in this function)
+    9 |     cyw43_arch_gpio_put(CYW43_WL_GPIO_LED_PIN,
+      |                         ^~~~~~~~~~~~~~~~~~~~~
+mongoose/tutorials/rp/pico-w//main.c:9:25: note: each undeclared identifier is reported only once for each function it appears in
+mongoose/tutorials/rp/pico-w//main.c:10:26: warning: implicit declaration of function ‘cyw43_arch_gpio_get’ [-Wimplicit-function-declaration]
+   10 |                         !cyw43_arch_gpio_get(CYW43_WL_GPIO_LED_PIN));
+      |                          ^~~~~~~~~~~~~~~~~~~
+mongoose/tutorials/rp/pico-w//main.c: In function ‘http_ev_handler’:
+mongoose/tutorials/rp/pico-w//main.c:49:21: warning: implicit declaration of function ‘to_ms_since_boot’ [-Wimplicit-function-declaration]
+   49 |     uint64_t tick = to_ms_since_boot(get_absolute_time());
+      |                     ^~~~~~~~~~~~~~~~
+mongoose/tutorials/rp/pico-w//main.c:49:38: warning: implicit declaration of function ‘get_absolute_time’ [-Wimplicit-function-declaration]
+   49 |     uint64_t tick = to_ms_since_boot(get_absolute_time());
+      |                                      ^~~~~~~~~~~~~~~~~
+mongoose/tutorials/rp/pico-w//main.c: In function ‘main’:
+mongoose/tutorials/rp/pico-w//main.c:80:3: warning: implicit declaration of function ‘stdio_init_all’ [-Wimplicit-function-declaration]
+   80 |   stdio_init_all();
+      |   ^~~~~~~~~~~~~~
+mongoose/tutorials/rp/pico-w//wifi.c: In function ‘mif_fn’:
+mongoose/tutorials/rp/pico-w//wifi.c:25:13: error: ‘MG_TCPIP_EV_STATE_CHANGE’ undeclared (first use in this function)
+   25 |   if (ev == MG_TCPIP_EV_STATE_CHANGE) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+mongoose/tutorials/rp/pico-w//wifi.c:25:13: note: each undeclared identifier is reported only once for each function it appears in
+mongoose/tutorials/rp/pico-w//wifi.c:32:35: error: ‘MG_TCPIP_STATE_READY’ undeclared (first use in this function)
+   32 |           *(uint8_t *) ev_data == MG_TCPIP_STATE_READY) {
+      |                                   ^~~~~~~~~~~~~~~~~~~~
+mongoose/tutorials/rp/pico-w//wifi.c:42:17: error: ‘MG_TCPIP_EV_WIFI_SCAN_RESULT’ undeclared (first use in this function)
+   42 |       if (ev == MG_TCPIP_EV_WIFI_SCAN_RESULT) {
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+mongoose/tutorials/rp/pico-w//wifi.c:48:24: error: ‘MG_TCPIP_EV_WIFI_SCAN_END’ undeclared (first use in this function)
+   48 |       } else if (ev == MG_TCPIP_EV_WIFI_SCAN_END) {
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~
+mongoose/tutorials/rp/pico-w//wifi.c:50:55: error: invalid use of undefined type ‘struct mg_tcpip_if’
+   50 |             (struct mg_tcpip_driver_pico_w_data *) ifp->driver_data;
+      |                                                       ^~
+mongoose/tutorials/rp/pico-w//wifi.c:62:35: error: ‘MG_TCPIP_STATE_DOWN’ undeclared (first use in this function)
+   62 |           *(uint8_t *) ev_data == MG_TCPIP_STATE_DOWN) {
+      |                                   ^~~~~~~~~~~~~~~~~~~
+mongoose/tutorials/rp/pico-w//wifi.c:64:57: error: invalid use of undefined type ‘struct mg_tcpip_if’
+   64 |             &((struct mg_tcpip_driver_pico_w_data *) ifp->driver_data)->wifi;
+      |                                                         ^~
+mongoose/tutorials/rp/pico-w//wifi.c:85:24: error: ‘MG_TCPIP_EV_WIFI_CONNECT_ERR’ undeclared (first use in this function)
+   85 |       } else if (ev == MG_TCPIP_EV_WIFI_CONNECT_ERR) {
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+mongoose/tutorials/rp/pico-w//wifi.c:96:57: error: invalid use of undefined type ‘struct mg_tcpip_if’
+   96 |             &((struct mg_tcpip_driver_pico_w_data *) ifp->driver_data)->wifi;
+      |                                                         ^~
+mongoose/tutorials/rp/pico-w//wifi.c: In function ‘wifi_setconfig’:
+mongoose/tutorials/rp/pico-w//wifi.c:112:33: error: invalid use of undefined type ‘struct mg_tcpip_driver_pico_w_data’
+  112 |   struct mg_wifi_data *wifi = &d->wifi;
+      |                                 ^~
+mongoose/tutorials/rp/pico-w//wifi.c:124:31: error: invalid use of undefined type ‘struct mg_tcpip_if’
+  124 |   ((struct mg_tcpip_if *) ifp)->fn = mif_fn;
+      |                               ^~

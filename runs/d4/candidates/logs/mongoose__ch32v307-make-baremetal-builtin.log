@@ -1,0 +1,10 @@
+In file included from mongoose/tutorials/wch/ch32v307-make-baremetal-builtin//hal.c:5:
+mongoose/tutorials/wch/ch32v307-make-baremetal-builtin//hal.h:13:10: fatal error: ch32v30x.h: No such file or directory
+   13 | #include <ch32v30x.h>
+      |          ^~~~~~~~~~~~
+compilation terminated.
+In file included from mongoose/tutorials/wch/ch32v307-make-baremetal-builtin//main.c:3:
+mongoose/tutorials/wch/ch32v307-make-baremetal-builtin//hal.h:13:10: fatal error: ch32v30x.h: No such file or directory
+   13 | #include <ch32v30x.h>
+      |          ^~~~~~~~~~~~
+compilation terminated.

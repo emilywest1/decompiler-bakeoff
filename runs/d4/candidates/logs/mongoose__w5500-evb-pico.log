@@ -1,0 +1,4 @@
+mongoose/tutorials/rp/w5500-evb-pico//main.c:4:10: fatal error: hardware/spi.h: No such file or directory
+    4 | #include "hardware/spi.h"
+      |          ^~~~~~~~~~~~~~~~
+compilation terminated.

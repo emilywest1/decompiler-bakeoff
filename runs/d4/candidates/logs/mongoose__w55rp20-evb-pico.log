@@ -1,0 +1,4 @@
+mongoose/tutorials/rp/w55rp20-evb-pico//main.c:4:10: fatal error: pico/stdlib.h: No such file or directory
+    4 | #include "pico/stdlib.h"
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.

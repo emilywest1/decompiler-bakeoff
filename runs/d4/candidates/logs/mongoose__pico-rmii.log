@@ -1,0 +1,8 @@
+mongoose/tutorials/rp/pico-rmii//driver_rp2040_rmii.c:8:10: fatal error: hardware/dma.h: No such file or directory
+    8 | #include "hardware/dma.h"
+      |          ^~~~~~~~~~~~~~~~
+compilation terminated.
+mongoose/tutorials/rp/pico-rmii//main.c:4:10: fatal error: pico/stdlib.h: No such file or directory
+    4 | #include "pico/stdlib.h"
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.

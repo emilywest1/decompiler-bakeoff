@@ -1,0 +1,7 @@
+program,opt_level,tool,gt_functions,found,decompiled,arity_evaluable,arity_correct,hits,not_found,decomp_failed,wrong_arity,status,recall,arity_accuracy,accuracy,source
+lz4,O2,ghidra,254,0,0,0,0,0,254,0,0,tool_failed,0.0,0.0,0.0,
+lz4,O2,angr,254,254,254,254,37,37,0,0,217,ok,1.0,0.1457,0.1457,out/decomp/angr/lz4-O2.csv
+lz4,O2,retdec,254,0,0,0,0,0,254,0,0,tool_failed,0.0,0.0,0.0,
+lua,O2,ghidra,712,0,0,0,0,0,712,0,0,tool_failed,0.0,0.0,0.0,
+lua,O2,angr,712,712,712,707,2,7,0,0,705,ok,1.0,0.0028,0.0098,out/decomp/angr/lua-O2.csv
+lua,O2,retdec,712,0,0,0,0,0,712,0,0,tool_failed,0.0,0.0,0.0,

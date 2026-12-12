@@ -1,0 +1,4 @@
+mongoose/tutorials/rp/usb//main.c:4:10: fatal error: hardware/clocks.h: No such file or directory
+    4 | #include "hardware/clocks.h"
+      |          ^~~~~~~~~~~~~~~~~~~
+compilation terminated.

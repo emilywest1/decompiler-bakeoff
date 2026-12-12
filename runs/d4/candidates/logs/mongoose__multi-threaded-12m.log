@@ -1,0 +1,13 @@
+In file included from /usr/include/features.h:502,
+                 from /usr/include/arpa/inet.h:21,
+                 from mongoose/mongoose.h:721,
+                 from mongoose/tutorials/core/multi-threaded-12m//main.c:11:
+/usr/include/pthread.h: In function ‘start_thread’:
+/usr/include/pthread.h:1340:1: error: nested function ‘pthread_equal’ declared ‘extern’
+ 1340 | __NTH (pthread_equal (pthread_t __thread1, pthread_t __thread2))
+      | ^~~~~
+/usr/include/pthread.h:1340:1: error: static declaration of ‘pthread_equal’ follows non-static declaration
+In file included from mongoose/tutorials/core/multi-threaded-12m//main.c:18:
+/usr/include/pthread.h:276:12: note: previous declaration of ‘pthread_equal’ with type ‘int(pthread_t,  pthread_t)’ {aka ‘int(long unsigned int,  long unsigned int)’}
+  276 | extern int pthread_equal (pthread_t __thread1, pthread_t __thread2)
+      |            ^~~~~~~~~~~~~

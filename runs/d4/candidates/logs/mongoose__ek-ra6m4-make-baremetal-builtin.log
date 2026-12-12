@@ -1,0 +1,10 @@
+In file included from mongoose/tutorials/renesas/ek-ra6m4-make-baremetal-builtin//hal.c:8:
+mongoose/tutorials/renesas/ek-ra6m4-make-baremetal-builtin//hal.h:13:10: fatal error: bsp_exceptions.h: No such file or directory
+   13 | #include "bsp_exceptions.h"
+      |          ^~~~~~~~~~~~~~~~~~
+compilation terminated.
+In file included from mongoose/tutorials/renesas/ek-ra6m4-make-baremetal-builtin//main.c:4:
+mongoose/tutorials/renesas/ek-ra6m4-make-baremetal-builtin//hal.h:13:10: fatal error: bsp_exceptions.h: No such file or directory
+   13 | #include "bsp_exceptions.h"
+      |          ^~~~~~~~~~~~~~~~~~
+compilation terminated.

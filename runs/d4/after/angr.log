@@ -1,0 +1,130 @@
+[angr] mbedtls-O2
+ERROR    | 2026-12-10 00:42:03,871 | angr.state_plugins.unicorn_engine | failed loading "unicornlib.so", unicorn support disabled ('NoneType' object has no attribute 'unicorn_py3')
+ERROR    | 2026-12-10 00:42:24,159 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: char[24] is 192 bits, the store is 128 bits. Using the store width.
+ERROR    | 2026-12-10 00:42:43,707 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: char is 8 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 00:43:53,567 | angr.analyses.calling_convention.fact_collector.SimEngineFactCollectorVEX | Unsupported Dirty amd64g_dirtyhelper_CPUID_avx512_SKX.
+ERROR    | 2026-12-10 00:43:53,657 | angr.analyses.calling_convention.fact_collector.SimEngineFactCollectorVEX | Unsupported Dirty amd64g_dirtyhelper_AES.
+ERROR    | 2026-12-10 00:43:54,193 | angr.analyses.reaching_definitions.engine_vex.SimEngineRDVEX | Unsupported Dirty amd64g_dirtyhelper_AESKEYGENASSIST.
+ERROR    | 2026-12-10 00:45:09,350 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: char is 8 bits, the store is 64 bits. Using the store width.
+[angr] sqlite-O2
+ERROR    | 2026-12-10 00:48:06,533 | angr.state_plugins.unicorn_engine | failed loading "unicornlib.so", unicorn support disabled ('NoneType' object has no attribute 'unicorn_py3')
+ERROR    | 2026-12-10 00:50:15,647 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: char is 8 bits, the store is 128 bits. Using the store width.
+CRITICAL | 2026-12-10 00:51:08,255 | angr.analyses.decompiler.region_identifier | No end node is found in a supposedly acyclic graph. Is it really acyclic?
+CRITICAL | 2026-12-10 00:51:08,347 | angr.analyses.decompiler.region_identifier | No end node is found in a supposedly acyclic graph. Is it really acyclic?
+CRITICAL | 2026-12-10 00:51:08,356 | angr.analyses.decompiler.region_identifier | No end node is found in a supposedly acyclic graph. Is it really acyclic?
+CRITICAL | 2026-12-10 00:51:08,398 | angr.analyses.decompiler.region_identifier | No end node is found in a supposedly acyclic graph. Is it really acyclic?
+ERROR    | 2026-12-10 00:52:10,779 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned int (32 bits) is 32 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-10 00:52:45,056 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 00:54:52,410 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: long long (64 bits) is 64 bits, the store is 128 bits. Using the store width.
+ERROR    | 2026-12-10 00:55:01,273 | angr.analyses.analysis | Caught and logged StopIteration with resilience: 
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.12/site-packages/angr/analyses/analysis.py", line 317, in _resilience
+    yield
+  File "/opt/venv/lib/python3.12/site-packages/angr/analyses/decompiler/decompiler.py", line 331, in __init__
+    self._decompile_with_cache()
+  File "/opt/venv/lib/python3.12/site-packages/angr/analyses/decompiler/decompiler.py", line 419, in _decompile_with_cache
+    self._decompile()
+  File "/opt/venv/lib/python3.12/site-packages/angr/utils/timing.py", line 73, in timed_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/angr/analyses/decompiler/decompiler.py", line 655, in _decompile
+    clinic.graph, self.region_identifier = self._run_region_simplification_passes(
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/angr/utils/timing.py", line 73, in timed_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/angr/analyses/decompiler/decompiler.py", line 896, in _run_region_simplification_passes
+    a = pass_(
+        ^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/angr/utils/timing.py", line 73, in timed_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/angr/analyses/decompiler/optimization_passes/lowered_switch_simplifier.py", line 192, in __init__
+    self.analyze()
+  File "/opt/venv/lib/python3.12/site-packages/angr/analyses/decompiler/optimization_passes/optimization_pass.py", line 544, in analyze
+    self._analyze_and_verify()
+  File "/opt/venv/lib/python3.12/site-packages/angr/analyses/decompiler/optimization_passes/optimization_pass.py", line 576, in _analyze_and_verify
+    updates = self._analyze(cache=cache)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/angr/analyses/decompiler/optimization_passes/lowered_switch_simplifier.py", line 228, in _analyze
+    variablehash_to_cases = self._find_cascading_switch_variable_comparisons()
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/angr/analyses/decompiler/optimization_passes/lowered_switch_simplifier.py", line 839, in _find_cascading_switch_variable_comparisons
+    if not self._copied_case_nodes_stay_inside(cases, cascade_nodes, head):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/angr/analyses/decompiler/optimization_passes/lowered_switch_simplifier.py", line 917, in _copied_case_nodes_stay_inside
+    children = self._dominator_children()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/angr/analyses/decompiler/optimization_passes/lowered_switch_simplifier.py", line 899, in _dominator_children
+    next(nn for nn in self._graph if self._graph.in_degree(nn) == 0),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration
+ERROR    | 2026-12-10 00:55:10,331 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: timeval is 128 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-10 00:55:48,114 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned short (16 bits) is 16 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 00:58:45,954 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned short (16 bits) is 16 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 00:59:15,803 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: char is 8 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-10 01:00:31,023 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: char* is 64 bits, the store is 128 bits. Using the store width.
+ERROR    | 2026-12-10 01:00:31,025 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: char* is 64 bits, the store is 128 bits. Using the store width.
+ERROR    | 2026-12-10 01:00:31,970 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: char* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:02:52,371 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: st_4a9260_1* is 64 bits, the store is 128 bits. Using the store width.
+ERROR    | 2026-12-10 01:03:39,065 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned int (32 bits) is 32 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-10 01:06:30,713 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: st_4c74c0_5* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:06:30,716 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: size_t is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:06:30,733 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: st_4c74c0_5* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:06:30,737 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: st_4c74c0_5* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:07:12,489 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned int (32 bits) is 32 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-10 01:07:20,317 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned int (32 bits) is 32 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-10 01:07:34,642 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: char is 8 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-10 01:09:42,189 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: char is 8 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:10:01,821 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: __m128i is 128 bits, the store is 8 bits. Using the store width.
+CRITICAL | 2026-12-10 01:10:31,185 | angr.analyses.decompiler.region_identifier | No end node is found in a supposedly acyclic graph. Is it really acyclic?
+CRITICAL | 2026-12-10 01:10:36,225 | angr.analyses.decompiler.region_identifier | No end node is found in a supposedly acyclic graph. Is it really acyclic?
+CRITICAL | 2026-12-10 01:10:36,548 | angr.analyses.decompiler.region_identifier | No end node is found in a supposedly acyclic graph. Is it really acyclic?
+CRITICAL | 2026-12-10 01:10:36,858 | angr.analyses.decompiler.region_identifier | No end node is found in a supposedly acyclic graph. Is it really acyclic?
+ERROR    | 2026-12-10 01:12:00,831 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:12:00,877 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:12:00,878 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:12:00,878 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:12:00,907 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:12:00,907 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:12:00,907 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:12:00,958 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:12:00,959 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:12:00,961 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:12:00,961 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:12:01,025 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:12:24,835 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned short (16 bits) is 16 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:14:17,377 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned int (32 bits) is 32 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-10 01:15:19,954 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: double is 64 bits, the store is 128 bits. Using the store width.
+ERROR    | 2026-12-10 01:15:50,352 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned int (32 bits) is 32 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-10 01:16:44,152 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned int (32 bits) is 32 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-10 01:17:23,637 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:17:23,640 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:17:23,641 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:17:23,643 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:17:23,643 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:17:23,659 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:17:23,661 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:17:23,661 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:17:23,662 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:17:23,664 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:17:45,580 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned int (32 bits) is 32 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-10 01:19:23,289 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: short (16 bits) is 16 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-10 01:19:33,569 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned int (32 bits) is 32 bits, the store is 128 bits. Using the store width.
+ERROR    | 2026-12-10 01:19:34,863 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned int (32 bits) is 32 bits, the store is 128 bits. Using the store width.
+[angr] mongoose-O2
+ERROR    | 2026-12-10 01:20:22,608 | angr.state_plugins.unicorn_engine | failed loading "unicornlib.so", unicorn support disabled ('NoneType' object has no attribute 'unicorn_py3')
+ERROR    | 2026-12-10 01:20:35,451 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: __m128i is 128 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-10 01:20:35,451 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: __m128i is 128 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-10 01:20:35,452 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: __m128i is 128 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-10 01:20:35,452 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: __m128i is 128 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-10 01:20:35,452 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: __m128i is 128 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-10 01:21:04,986 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 128 bits. Using the store width.
+ERROR    | 2026-12-10 01:21:04,986 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: char* is 64 bits, the store is 128 bits. Using the store width.
+ERROR    | 2026-12-10 01:22:07,240 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned int (32 bits) is 32 bits, the store is 64 bits. Using the store width.
+[score] wrote 9 rows to results.csv, 3 rows to summary.csv
+[score] accuracy (hits / source functions), all programs pooled:
+        tool           -O2
+        ghidra        0.0%
+        angr         12.2%
+        retdec        0.0%

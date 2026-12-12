@@ -1,0 +1,150 @@
+No installed jimsh or tclsh, building local bootstrap jimsh0
+Configuring SQLite version 3.56.0
+Host System...x86_64-pc-linux-gnu
+Build System...x86_64-pc-linux-gnu
+Source dir = /work/sqlite
+Build dir  = /work/sqlite
+C compiler... cc -O2 -g 
+C++ compiler... c++ -O2 -g 
+Build C compiler...cc
+Checking for stdlib.h...ok
+Checking for sys/types.h...ok
+Checking if -D_FILE_OFFSET_BITS=64 is needed...no
+SQLITE_DEBUG build? no
+Looking for install ... /usr/bin/install
+Checking for int8_t...ok
+Checking for int16_t...ok
+Checking for int32_t...ok
+Checking for int64_t...ok
+Checking for intptr_t...ok
+Checking for uint8_t...ok
+Checking for uint16_t...ok
+Checking for uint32_t...ok
+Checking for uint64_t...ok
+Checking for uintptr_t...ok
+Checking for gmtime_r...ok
+Checking for isnan...ok
+Checking for localtime_r...ok
+Checking for localtime_s...not found
+Checking for usleep...ok
+Checking for utime...ok
+Checking for pread...ok
+Checking for pread64...ok
+Checking for pwrite...ok
+Checking for pwrite64...ok
+Checking libs for fdatasync...none needed
+Checking libs for nanosleep...none needed
+Checking for sys/types.h...(cached) ok
+Checking for sys/stat.h...ok
+Checking for dlfcn.h...ok
+Checking for unistd.h...ok
+Checking for stdlib.h...(cached) ok
+Checking for malloc.h...ok
+Checking for memory.h...ok
+Checking for string.h...ok
+Checking for strings.h...ok
+Checking for inttypes.h...ok
+Checking for zlib.h...not found
+Use amalgamation for builds? yes
+Use gcov? no
+test-runner flags: no
+Use #line macros in the amalgamation: no
+Checking whether the C compiler accepts -fsanitize=address...yes
+Checking whether the C compiler accepts -fsanitize=bounds-strict...yes
+Checking for a suitable tcl... 
+Checking for tclsh9.1...no
+Checking for tclsh9.0...no
+Checking for tclsh8.6...no
+Checking for tclsh...no
+WARNING: [ sqlite-check-tcl ]: Cannot determine TCLLIBDIR.
+
+    WARNING: Cannot find a usable tclConfig.sh file.  Use
+    --with-tcl=DIR to specify a directory where tclConfig.sh can be
+    found.  SQLite does not use Tcl internally, but some optional
+    components require Tcl, including tests and sqlite3_analyzer.
+
+Checking for Tcl to use for code generation... 
+Checking for dirent.h...ok
+Checking for sys/time.h...ok
+Checking for realpath...ok
+Tcl for code generation: jimsh
+Emscripten SDK? not found
+Statically link tclsqlite3? no
+Statically link CLI shell? no
+Checking for AVX2 flags for vec1... -mavx2 -mfma
+Checking whether the C compiler accepts -rpath /usr/local/lib...no
+Checking whether the C compiler accepts -Wl,-rpath,/usr/local/lib...yes
+Support threadsafe operation? Checking for libs...
+Checking libs for pthread_create...none needed
+Checking libs for pthread_mutexattr_init...none needed
+Checking libs for dlopen...none needed
+Loadable extension support enabled. 
+Checking libs for ceil...-lm
+Enabling math SQL functions
+ICU support is disabled.
+Checking for line-editing capability...
+Line-editing support for the sqlite3 shell: none
+Build shared library? no
+Build static library? yes
+Feature flags...
+  - fts3
+  - fts4
+  - fts5
+  - geopoly
+  - rtree
+  - rbu
+  - session
+  - update-limit
+  - memsys5
+  - memsys3
+  - scanstatus
+  - column-metadata
+  - dbpage
+  - dbstat
+  - carray
+  + json
+Library feature flags: -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_ENABLE_PERCENTILE -DSQLITE_THREADSAFE=1
+Shell options: -DSQLITE_DQS=0 -DSQLITE_ENABLE_BYTECODE_VTAB -DSQLITE_ENABLE_DBPAGE_VTAB -DSQLITE_ENABLE_DBSTAT_VTAB -DSQLITE_ENABLE_EXPLAIN_COMMENTS -DSQLITE_ENABLE_FTS4 -DSQLITE_ENABLE_OFFSET_SQL_FUNC -DSQLITE_ENABLE_PERCENTILE -DSQLITE_ENABLE_RTREE -DSQLITE_ENABLE_STMTVTAB -DSQLITE_ENABLE_UNKNOWN_SQL_FUNCTION -DSQLITE_STRICT_SUBTYPE=1
+Created Makefile from Makefile.in
+Created sqlite3.pc from sqlite3.pc.in
+Created sqlite_cfg.h
+cc -g -o jimsh -O1 -DHAVE_REALPATH /work/sqlite/autosetup/jimsh0.c
+cc -g -o mkkeywordhash -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_ENABLE_PERCENTILE -DSQLITE_THREADSAFE=1   /work/sqlite/tool/mkkeywordhash.c
+cc -g -o src-verify /work/sqlite/tool/src-verify.c
+touch .main.mk.checks
+cc -g -o lemon /work/sqlite/tool/lemon.c
+cc -g -o mksourceid /work/sqlite/tool/mksourceid.c
+./mkkeywordhash > keywordhash.h
+cp /work/sqlite/tool/lempar.c .
+cp /work/sqlite/src/parse.y .
+cp /work/sqlite/ext/fts5/fts5parse.y .
+./lemon -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_ENABLE_PERCENTILE -DSQLITE_THREADSAFE=1   -S parse.y
+rm -f fts5parse.h
+./lemon  -S fts5parse.y
+./jimsh /work/sqlite/tool/mkshellc.tcl shell.c
+./jimsh /work/sqlite/tool/mkctimec.tcl
+./jimsh /work/sqlite/tool/mkpragmatab.tcl
+./jimsh /work/sqlite/tool/mkcombo.tcl /work/sqlite/ext/qrf/qrf.h /work/sqlite/ext/qrf/qrf.c /work/sqlite/src/tclsqlite.c -o tclsqlite-ex.c
+cat parse.h /work/sqlite/src/vdbe.c | ./jimsh /work/sqlite/tool/mkopcodeh.tcl >opcodes.h
+./jimsh /work/sqlite/tool/mksqlite3h.tcl /work/sqlite -o sqlite3.h
+./jimsh /work/sqlite/ext/fts5/tool/mkfts5c.tcl
+Overwriting ctime.c...
+Overwriting pragma.h with new pragma table...
+./jimsh /work/sqlite/tool/mkopcodec.tcl opcodes.h >opcodes.c
+cp /work/sqlite/ext/fts5/fts5.h .
+rm -rf tsrc
+mkdir tsrc
+cp -f /work/sqlite/src/alter.c /work/sqlite/src/analyze.c /work/sqlite/src/attach.c /work/sqlite/src/auth.c /work/sqlite/src/backup.c /work/sqlite/src/bitvec.c /work/sqlite/src/btmutex.c /work/sqlite/src/btree.c /work/sqlite/src/btree.h /work/sqlite/src/btreeInt.h /work/sqlite/src/build.c /work/sqlite/src/callback.c /work/sqlite/src/carray.c /work/sqlite/src/complete.c ctime.c /work/sqlite/src/date.c /work/sqlite/src/dbpage.c /work/sqlite/src/dbstat.c /work/sqlite/src/delete.c /work/sqlite/src/expr.c /work/sqlite/src/fault.c /work/sqlite/src/fkey.c /work/sqlite/src/func.c /work/sqlite/src/global.c /work/sqlite/src/hash.c /work/sqlite/src/hash.h /work/sqlite/src/hwtime.h /work/sqlite/src/insert.c /work/sqlite/src/json.c /work/sqlite/src/legacy.c /work/sqlite/src/loadext.c /work/sqlite/src/main.c /work/sqlite/src/malloc.c /work/sqlite/src/mem0.c /work/sqlite/src/mem1.c /work/sqlite/src/mem2.c /work/sqlite/src/mem3.c /work/sqlite/src/mem5.c /work/sqlite/src/memdb.c /work/sqlite/src/memjournal.c /work/sqlite/src/msvc.h /work/sqlite/src/mutex.c /work/sqlite/src/mutex.h /work/sqlite/src/mutex_noop.c /work/sqlite/src/mutex_unix.c /work/sqlite/src/mutex_w32.c /work/sqlite/src/notify.c /work/sqlite/src/os.c /work/sqlite/src/os.h /work/sqlite/src/os_common.h /work/sqlite/src/os_setup.h /work/sqlite/src/os_kv.c /work/sqlite/src/os_unix.c /work/sqlite/src/os_win.c /work/sqlite/src/os_win.h /work/sqlite/src/pager.c /work/sqlite/src/pager.h /work/sqlite/src/parse.y /work/sqlite/src/pcache.c /work/sqlite/src/pcache.h /work/sqlite/src/pcache1.c /work/sqlite/src/pragma.c pragma.h /work/sqlite/src/prepare.c /work/sqlite/src/printf.c /work/sqlite/src/random.c /work/sqlite/src/resolve.c /work/sqlite/src/rowset.c /work/sqlite/src/select.c /work/sqlite/src/status.c /work/sqlite/src/shell.c.in /work/sqlite/src/sqlite.h.in /work/sqlite/src/sqlite3ext.h /work/sqlite/src/sqliteInt.h /work/sqlite/src/sqliteLimit.h /work/sqlite/src/table.c tclsqlite-ex.c /work/sqlite/src/threads.c /work/sqlite/src/tokenize.c /work/sqlite/src/treeview.c /work/sqlite/src/trigger.c /work/sqlite/src/utf.c /work/sqlite/src/update.c /work/sqlite/src/upsert.c /work/sqlite/src/util.c /work/sqlite/src/vacuum.c /work/sqlite/src/vdbe.c /work/sqlite/src/vdbe.h /work/sqlite/src/vdbeapi.c /work/sqlite/src/vdbeaux.c /work/sqlite/src/vdbeblob.c /work/sqlite/src/vdbemem.c /work/sqlite/src/vdbesort.c /work/sqlite/src/vdbetrace.c /work/sqlite/src/vdbevtab.c /work/sqlite/src/vdbeInt.h /work/sqlite/src/vtab.c /work/sqlite/src/vxworks.h /work/sqlite/src/wal.c /work/sqlite/src/wal.h /work/sqlite/src/walker.c /work/sqlite/src/where.c /work/sqlite/src/wherecode.c /work/sqlite/src/whereexpr.c /work/sqlite/src/whereInt.h /work/sqlite/src/window.c /work/sqlite/ext/fts3/fts3.c /work/sqlite/ext/fts3/fts3.h /work/sqlite/ext/fts3/fts3Int.h /work/sqlite/ext/fts3/fts3_aux.c /work/sqlite/ext/fts3/fts3_expr.c /work/sqlite/ext/fts3/fts3_hash.c /work/sqlite/ext/fts3/fts3_hash.h /work/sqlite/ext/fts3/fts3_icu.c /work/sqlite/ext/fts3/fts3_porter.c /work/sqlite/ext/fts3/fts3_snippet.c /work/sqlite/ext/fts3/fts3_tokenizer.h /work/sqlite/ext/fts3/fts3_tokenizer.c /work/sqlite/ext/fts3/fts3_tokenizer1.c /work/sqlite/ext/fts3/fts3_tokenize_vtab.c /work/sqlite/ext/fts3/fts3_unicode.c /work/sqlite/ext/fts3/fts3_unicode2.c /work/sqlite/ext/fts3/fts3_write.c /work/sqlite/ext/icu/sqliteicu.h /work/sqlite/ext/icu/icu.c /work/sqlite/ext/rtree/rtree.h /work/sqlite/ext/rtree/rtree.c /work/sqlite/ext/rtree/geopoly.c /work/sqlite/ext/session/sqlite3session.c /work/sqlite/ext/session/sqlite3session.h /work/sqlite/ext/rbu/sqlite3rbu.h /work/sqlite/ext/rbu/sqlite3rbu.c /work/sqlite/ext/misc/stmt.c keywordhash.h opcodes.c opcodes.h parse.c parse.h sqlite_cfg.h shell.c sqlite3.h tsrc
+rm -f tsrc/sqlite.h.in tsrc/parse.y
+./jimsh /work/sqlite/tool/vdbe-compress.tcl  <tsrc/vdbe.c >vdbe.new
+mv -f vdbe.new tsrc/vdbe.c
+cp fts5.c fts5.h tsrc
+touch .target_source
+./jimsh /work/sqlite/tool/mksqlite3c.tcl --linemacros=0 
+cp tsrc/sqlite3ext.h .
+cp /work/sqlite/ext/session/sqlite3session.h .
+cc -DNDEBUG -fPIC -O2 -g  -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_ENABLE_PERCENTILE -DSQLITE_THREADSAFE=1    -D_HAVE_SQLITE_CONFIG_H -DBUILD_sqlite -I. -I/work/sqlite/src -I/work/sqlite/ext/rtree -I/work/sqlite/ext/icu -I/work/sqlite/ext/fts3 -I/work/sqlite/ext/session -I/work/sqlite/ext/misc  -o sqlite3 \
+	shell.c sqlite3.c \
+	 \
+	 -DSQLITE_DQS=0 -DSQLITE_ENABLE_BYTECODE_VTAB -DSQLITE_ENABLE_DBPAGE_VTAB -DSQLITE_ENABLE_DBSTAT_VTAB -DSQLITE_ENABLE_EXPLAIN_COMMENTS -DSQLITE_ENABLE_FTS4 -DSQLITE_ENABLE_OFFSET_SQL_FUNC -DSQLITE_ENABLE_PERCENTILE -DSQLITE_ENABLE_RTREE -DSQLITE_ENABLE_STMTVTAB -DSQLITE_ENABLE_UNKNOWN_SQL_FUNCTION -DSQLITE_STRICT_SUBTYPE=1  \
+	-Wl,-rpath,/usr/local/lib  -lm      

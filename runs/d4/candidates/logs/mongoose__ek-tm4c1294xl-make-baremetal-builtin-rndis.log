@@ -1,0 +1,19 @@
+In file included from mongoose/tutorials/ti/ek-tm4c1294xl-make-baremetal-builtin-rndis//main.c:4:
+mongoose/tutorials/ti/ek-tm4c1294xl-make-baremetal-builtin-rndis//hal.h:7:10: fatal error: TM4C1294NCPDT.h: No such file or directory
+    7 | #include "TM4C1294NCPDT.h"
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+In file included from mongoose/tutorials/ti/ek-tm4c1294xl-make-baremetal-builtin-rndis//syscalls.c:3:
+mongoose/tutorials/ti/ek-tm4c1294xl-make-baremetal-builtin-rndis//hal.h:7:10: fatal error: TM4C1294NCPDT.h: No such file or directory
+    7 | #include "TM4C1294NCPDT.h"
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+In file included from mongoose/tutorials/ti/ek-tm4c1294xl-make-baremetal-builtin-rndis//sysinit.c:8:
+mongoose/tutorials/ti/ek-tm4c1294xl-make-baremetal-builtin-rndis//hal.h:7:10: fatal error: TM4C1294NCPDT.h: No such file or directory
+    7 | #include "TM4C1294NCPDT.h"
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+mongoose/tutorials/ti/ek-tm4c1294xl-make-baremetal-builtin-rndis//usb_descriptors.c:26:10: fatal error: tusb.h: No such file or directory
+   26 | #include "tusb.h"
+      |          ^~~~~~~~
+compilation terminated.

@@ -1,0 +1,10 @@
+program,opt_level,tool,gt_functions,found,decompiled,arity_evaluable,arity_correct,hits,not_found,decomp_failed,wrong_arity,status,recall,arity_accuracy,accuracy,source
+mbedtls,O2,ghidra,982,0,0,0,0,0,982,0,0,tool_failed,0.0,0.0,0.0,
+mbedtls,O2,angr,982,982,982,982,48,48,0,0,934,ok,1.0,0.0489,0.0489,../d4/before-order1/out/decomp/angr/mbedtls-O2.csv
+mbedtls,O2,retdec,982,0,0,0,0,0,982,0,0,tool_failed,0.0,0.0,0.0,
+sqlite,O2,ghidra,2218,0,0,0,0,0,2218,0,0,tool_failed,0.0,0.0,0.0,
+sqlite,O2,angr,2218,2218,2216,2164,82,134,0,2,2082,ok,1.0,0.0379,0.0604,../d4/before-order1/out/decomp/angr/sqlite-O2.csv
+sqlite,O2,retdec,2218,0,0,0,0,0,2218,0,0,tool_failed,0.0,0.0,0.0,
+mongoose,O2,ghidra,312,0,0,0,0,0,312,0,0,tool_failed,0.0,0.0,0.0,
+mongoose,O2,angr,312,312,312,297,233,248,0,0,64,ok,1.0,0.7845,0.7949,../d4/before-order1/out/decomp/angr/mongoose-O2.csv
+mongoose,O2,retdec,312,0,0,0,0,0,312,0,0,tool_failed,0.0,0.0,0.0,

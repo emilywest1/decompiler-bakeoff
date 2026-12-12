@@ -1,0 +1,23 @@
+[angr] lz4-O2
+ERROR    | 2026-12-09 22:47:07,017 | angr.state_plugins.unicorn_engine | failed loading "unicornlib.so", unicorn support disabled ('NoneType' object has no attribute 'unicorn_py3')
+ERROR    | 2026-12-09 22:49:01,046 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned short (16 bits) is 16 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-09 22:49:11,332 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned int (32 bits) is 32 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-09 22:49:43,254 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: void* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-09 22:50:32,363 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned int (32 bits) is 32 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-09 22:50:37,291 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned long long (64 bits) is 64 bits, the store is 128 bits. Using the store width.
+ERROR    | 2026-12-09 22:51:05,103 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: char* is 64 bits, the store is 128 bits. Using the store width.
+ERROR    | 2026-12-09 22:51:07,779 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned long long (64 bits) is 64 bits, the store is 128 bits. Using the store width.
+[time] lz4 265 s
+[angr] lua-O2
+ERROR    | 2026-12-09 22:51:32,406 | angr.state_plugins.unicorn_engine | failed loading "unicornlib.so", unicorn support disabled ('NoneType' object has no attribute 'unicorn_py3')
+ERROR    | 2026-12-09 22:54:06,457 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: char is 8 bits, the store is 64 bits. Using the store width.
+ERROR    | 2026-12-09 22:54:09,781 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: st_427cc0_1* is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-09 22:54:09,782 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: size_t is 64 bits, the store is 32 bits. Using the store width.
+ERROR    | 2026-12-09 22:54:14,581 | angr.analyses.decompiler.structured_codegen.c | Store data lifted to a C type of a different size: unsigned int (32 bits) is 32 bits, the store is 64 bits. Using the store width.
+[time] lua 222 s
+[score] wrote 6 rows to results.csv, 3 rows to summary.csv
+[score] accuracy (hits / source functions), all programs pooled:
+        tool           -O2
+        ghidra        0.0%
+        angr          4.5%
+        retdec        0.0%

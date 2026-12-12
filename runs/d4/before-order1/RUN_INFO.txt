@@ -1,0 +1,9 @@
+condition: BEFORE (no isolation) - BASELINE ORDER: one shared process, mbedtls -> sqlite -> mongoose
+angr: 10.0.5   timeout: 60s/function   opt: -O2
+harness code: decompile/run_angr.py from the bakeoff image (repo HEAD e20f5c3)
+started: 2026-12-09T23:17:36+00:00
+binaries (sha256 of stripped copy):
+  b22d2aaee7c0600ab4a9fa7442d5e71c334598849f12e95d20c9786c7e8f399b  mbedtls-O2.stripped
+  0859473cf95bf48ef7cedc9e69ef407ed1ff3b54e9f2754e972a7cd6c3dbf46c  mongoose-O2.stripped
+  01f3e55083bc6aa3a8a40c20a9f5cad3c1813652e142570c053e17fc5e223ce5  sqlite-O2.stripped
+finished: 2026-12-09T23:59:16+00:00   wall time: 2500 s   exit: 0

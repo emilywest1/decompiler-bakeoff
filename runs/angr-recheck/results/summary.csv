@@ -1,0 +1,4 @@
+tool,opt_level,programs_scored,tools_failed,gt_functions,hits,not_found,decomp_failed,wrong_arity,accuracy,mean_program_accuracy
+ghidra,O2,2,2,966,0,966,0,0,0.0,0.0
+angr,O2,2,0,966,44,0,0,922,0.0455,0.0777
+retdec,O2,2,2,966,0,966,0,0,0.0,0.0

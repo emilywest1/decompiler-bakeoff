@@ -1,0 +1,12 @@
+mongoose/tutorials/rp/pico-rndis//main.c:5:10: fatal error: pico/stdlib.h: No such file or directory
+    5 | #include "pico/stdlib.h"
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+mongoose/tutorials/rp/pico-rndis//msc_disk.c:27:10: fatal error: tusb.h: No such file or directory
+   27 | #include "tusb.h"
+      |          ^~~~~~~~
+compilation terminated.
+mongoose/tutorials/rp/pico-rndis//usb_descriptors.c:27:10: fatal error: tusb.h: No such file or directory
+   27 | #include "tusb.h"
+      |          ^~~~~~~~
+compilation terminated.
